@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100&icon_names=favorite,home,search,settings"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_forward"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container-fluid container navbar-inner">
+        <a class="logo poppins-semibold" href="#"
+          ><img src="Perez Designs copy.png" alt="" width="40px" />Perez Devs</a
+        >
+
+        <!-- Mobile toggle button -->
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span
+            class="material-symbols-outlined"
+            style="color: white; font-size: 30px"
+          >
+            menu
+          </span>
+        </button>
+
+        <ul class="nav-links poppins-regular">
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+        <a href="#contact" style="color: white; text-decoration: none"
+          ><button class="contact-button">Contact</button></a
+        >
+      </div>
+    </nav>
+    <main>
+      <section class="hero-section container-fluid">
+        <div class="container">
+          <div
+            class="row flex-lg-row-reverse align-items-center g-5 py-5 hero-row"
+          >
+            <div class="col-12 col-sm-8 col-lg-7 img-fluid">
+              <img
+                src="Joy.png"
+                class="d-block mx-lg-auto img-fluid"
+                alt="Bootstrap Themes"
+                width="700"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-lg-5">
+              <h1
+                class="display-5 fw-bolder text-body-emphasis lh-1 mb-3 poppins-bold"
+              >
+                Looking for a
+                <span id="job" class="poppins-extrabold">Web Developer?</span>
+              </h1>
+              <p class="lead">
+                Are you looking for a skilled and passionate web developer? I
+                specialize in building dynamic websites and also handle graphic
+                and web design for a complete creative solution.
+              </p>
+              <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                <a href="#contact" style="color: white; text-decoration: none">
+                  <button
+                    type="button"
+                    class="btn btn-primary btn-lg px-4 me-md-3 col-12"
+                  >
+                    Hire Me
+                  </button>
+                </a>
+                <a href="#about" style="color: white; text-decoration: none">
+                  <button
+                    type="button"
+                    class="btn btn-outline-secondary btn-lg px-4 col-12"
+                  >
+                    Read More
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-us container" id="about">
+        <h2 class="text-center miguer-font">About me</h2>
+
+        <div
+          class="row flex-lg-row-reverse align-items-center g-5 py-5 about-holder"
+        >
+          <div class="col-lg-6 about-details">
+            <h3 class="display-9 fw-bold text-body-emphasis lh-1 mb-3">
+              Who Am I?
+            </h3>
+
+            <p class="lead">
+              Hello! My name is
+              <span class="about-name">Perez Emmanuel</span>, and I am a young
+              and passionate web developer dedicated to creating stunning and
+              functional websites. With a keen eye for design and a strong
+              foundation in coding, I strive to bring my clients' visions to
+              life on the web.
+            </p>
+
+            <ul class="about-info">
+              <li>Name: Perez Emmanuel</li>
+              <li>Address: 13 Dada Onijomo, Awodiora Estate, Lagos Nigeria.</li>
+              <li>Email: godspoweremmauel204@gmail.com</li>
+              <li>Phone: +234 916 839 2914 || +234 811 048 1225</li>
+              <li>Experience: 3 years</li>
+            </ul>
+
+            <button class="see-more">See more</button>
+          </div>
+
+          <div class="col-12 col-sm-8 col-lg-6 img-fluid">
+            <img
+              src="About-developer.png"
+              class="d-block mx-lg-auto img-fluid about-image"
+              alt="Bootstrap Themes"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="services container" id="services">
+        <h2 class="text-center miguer-font">Services</h2>
+        <div class="service-all">
+          <div class="profile">
+            <img src="./About-developer.png" alt="Full stack developer" />
+            <div>
+              <div>Perez Emmanuel</div>
+              <div>Full stack developer/ Designer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-1 py-5 row-cols-1 row-cols-lg-3 feature-container">
+          <div class="feature col col-lg-4">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center bg-gradient fs-3 mb-3"
+            >
+              <img src="coding.png" alt="" width="40px" />
+            </div>
+            <h3 class="fs-2 text-body-emphasis">Web Development</h3>
+            <p class="feature-text">
+              I build fast, responsive, and user-friendly websites that don’t
+              just look good—they perform. I combine clean code, modern design,
+              and solid functionality to bring your ideas to life, ensuring your
+              site works seamlessly across all devices and drives real results
+              for your business.
+            </p>
+            <a href="#" class="icon-link">
+              See more
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+          <div class="feature col col-lg-4">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center bg-gradient fs-2 mb-3"
+            >
+              <img src="curve.png" alt="" width="40px" />
+            </div>
+            <h3 class="fs-3 text-body-emphasis">Graphic Design</h3>
+            <p class="feature-text">
+              I create eye-catching, professional designs that communicate your
+              message clearly and leave a lasting impression. I blend creativity
+              with strategy to deliver visuals that not only look great but also
+              connect with your audience and elevate your brand.
+            </p>
+            <a href="#" class="icon-link">
+              See more
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+          <div class="feature col col-lg-4">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center bg-gradient fs-3 mb-3"
+            >
+              <img src="./ux-design.png" alt="" width="40px" />
+            </div>
+            <h3 class="fs-3 text-body-emphasis">Web design</h3>
+            <p class="feature-text">
+              You should employ me because I design modern, visually appealing,
+              and user-centered websites that make your brand stand out. My
+              focus is on creating designs that are not only beautiful but also
+              intuitive, responsive, and built to convert visitors into
+              customers.
+            </p>
+            <a href="#" class="icon-link">
+              See more
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="more-service">
+          <a href="" class="more-service">
+            <span>See more</span>
+            <span class="material-symbols-outlined"> arrow_forward </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="skills container" id="skills">
+        <h2 class="text-center miguer-font">Skills</h2>
+
+        <div class="row row-cols-lg-3">
+          <div class="skill html">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./html-5.png" alt="" width="40px" /></div>
+                <div><h4>HTML</h4></div>
+              </div>
+              <div class="percentage" data-target="92">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="92"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="92"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+          <div class="skill css">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./css-3.png" alt="" width="40px" /></div>
+                <div><h4>CSS</h4></div>
+              </div>
+              <div class="percentage" data-target="87">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="87"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="87"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+          <div class="skill javascript">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./js.png" alt="" width="40px" /></div>
+                <div><h4>JavaScript</h4></div>
+              </div>
+              <div class="percentage" data-target="75">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="75"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="75"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+
+          <div class="skill jquery">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./social.png" alt="" width="40px" /></div>
+                <div><h4>jQuery</h4></div>
+              </div>
+              <div class="percentage" data-target="80">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="80"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="80"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+          <div class="skill reactjs">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./physics.png" alt="" width="40px" /></div>
+                <div><h4>ReactJs</h4></div>
+              </div>
+              <div class="percentage" data-target="79">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="79"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="79"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+          <div class="skill nodejs">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./nodejs.png" alt="" width="40px" /></div>
+                <div><h4>NodeJS</h4></div>
+              </div>
+              <div class="percentage" data-target="82">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="82"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="82"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+
+          <div class="skill postgresql">
+            <div class="skill-head">
+              <div class="skill-title">
+                <div><img src="./postgre.png" alt="" width="40px" /></div>
+                <div><h4>PostgreSQL</h4></div>
+              </div>
+              <div class="percentage" data-target="75">0%</div>
+            </div>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Animated striped example"
+              aria-valuenow="75"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div
+                class="progress-bar progress-bar-animated"
+                data-width="75"
+                style="width: 0%"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work-experience container-fluid work-container">
+        <div class="container">
+          <h2 class="text-center miguer-font py-5">Work Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-year">2021</div>
+                <small>10-23</small> <br />
+                <p>
+                  Did my Internship at the Curve Africa learning Front-End
+                  Engineering
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-year">2023</div>
+                <small></small>
+                <p>
+                  Worked for Urbanfood food Blog as a Software Engineer &
+                  Graphics Designer
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-year">2024</div>
+                <p>
+                  Worked as an Assistant Front-End Engineer for the development
+                  of Orekoya Political Train campaign website (contract)
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-year">2025</div>
+                <p>
+                  Worked for Oduduwa University Alumni for the development of
+                  their Alumni website
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects container-fluid" id="projects">
+        <h2 class="text-center miguer-font">My Stats</h2>
+        <div class="stats-container container">
+          <div class="stat-box">
+            <div class="stat-title">Completed Projects</div>
+            <div class="counter poppins-bold" data-target="24">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-title">Happy Clients</div>
+            <div class="counter poppins-bold" data-target="15">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-title">Ongoing Projects</div>
+            <div class="counter poppins-bold" data-target="7">0</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="my-projects container" id="#myProjects">
+        <h2 class="text-center miguer-font">My Projects</h2>
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+          <div class="col project-card">
+            <a
+              href="https://ouiaa.com/"
+              target="_blank"
+              style="text-decoration: none"
+            >
+              <div
+                class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                style="
+                  background-image: url('./download\ \(19\).jfif');
+                  background-size: cover;
+                "
+              >
+                <div
+                  class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"
+                >
+                  <h3
+                    class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold"
+                    style="text-shadow: 2px 2px 4px rgba(9, 1, 126, 0.9)"
+                  >
+                    Oduduwa University Alumni Website
+                  </h3>
+                  <ul class="d-flex list-unstyled mt-auto">
+                    <li class="me-auto">
+                      <img
+                        src="./download (19).jfif"
+                        alt="Bootstrap"
+                        width="32"
+                        height="32"
+                        class="rounded-circle border-white"
+                        style="border: 2px solid white"
+                      />
+                    </li>
+                    <li class="d-flex align-items-center me-3">
+                      <svg
+                        class="bi me-2"
+                        width="1em"
+                        height="1em"
+                        role="img"
+                        aria-label="Location"
+                      >
+                        <use xlink:href="#geo-fill"></use>
+                      </svg>
+                      <small>ouiaa.com</small>
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <svg
+                        class="bi me-2"
+                        width="1em"
+                        height="1em"
+                        role="img"
+                        aria-label="Duration"
+                      >
+                        <use xlink:href="#calendar3"></use>
+                      </svg>
+                      <small>3/07/24</small>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col project-card">
+            <a
+              href="https://orekoyapoliticaltrain.com/"
+              target="_blank"
+              style="text-decoration: none"
+            >
+              <div
+                class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                style="
+                  background-image: url('./Orekoya.png');
+                  background-position: center;
+                  background-size: cover;
+                "
+              >
+                <div
+                  class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"
+                >
+                  <h3
+                    class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold"
+                    style="text-shadow: 2px 2px 4px rgba(9, 1, 126, 0.9)"
+                  >
+                    Orekoya Political Train
+                  </h3>
+                  <ul class="d-flex list-unstyled mt-auto">
+                    <li class="me-auto">
+                      <img
+                        src="./Orekoya.png"
+                        alt="Bootstrap"
+                        width="32"
+                        height="32"
+                        class="rounded-circle border-white"
+                        style="border: 2px solid white"
+                      />
+                    </li>
+                    <li class="d-flex align-items-center me-3">
+                      <svg
+                        class="bi me-2"
+                        width="1em"
+                        height="1em"
+                        role="img"
+                        aria-label="Location"
+                      >
+                        <use xlink:href="#geo-fill"></use>
+                      </svg>
+                      <small>orekoyapoliticaltrain.com</small>
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <svg
+                        class="bi me-2"
+                        width="1em"
+                        height="1em"
+                        role="img"
+                        aria-label="Duration"
+                      >
+                        <use xlink:href="#calendar3"></use>
+                      </svg>
+                      <small>22/12/24</small>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col project-card">
+            <a
+              href="https://urbanfood-blog.onrender.com/"
+              target="_blank"
+              style="text-decoration: none"
+            >
+              <div
+                class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                style="
+                  background-image: url('./Restaurant\ Business\ Card\ Template_\ Chinese\ Food\,\ Editable\ Canva\ Design\ \(Digital\ Download\).jfif');
+                  background-size: cover;
+                "
+              >
+                <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1">
+                  <h3
+                    class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold"
+                    style="text-shadow: 2px 2px 4px rgba(9, 1, 126, 0.9)"
+                  >
+                    Urbanfood Blog Website
+                  </h3>
+                  <ul class="d-flex list-unstyled mt-auto">
+                    <li class="me-auto">
+                      <img
+                        src="./Restaurant Business Card Template_ Chinese Food, Editable Canva Design (Digital Download).jfif"
+                        alt="Bootstrap"
+                        width="32"
+                        height="32"
+                        class="rounded-circle border-white"
+                        style="border: 2px solid white"
+                      />
+                    </li>
+                    <li class="d-flex align-items-center me-3">
+                      <svg
+                        class="bi me-2"
+                        width="1em"
+                        height="1em"
+                        role="img"
+                        aria-label="Location"
+                      >
+                        <use xlink:href="#geo-fill"></use>
+                      </svg>
+                      <small>urbanfood-blog.onrender.com/</small>
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <svg
+                        class="bi me-2"
+                        width="1em"
+                        height="1em"
+                        role="img"
+                        aria-label="Duration"
+                      >
+                        <use xlink:href="#calendar3"></use>
+                      </svg>
+                      <small>03/04/25</small>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials container-fluid" id="testimonials">
+        <h2 class="text-center miguer-font testimonial__title">
+          What our clients say
+        </h2>
+
+        <div class="testimonial__swiper container swiper">
+          <div class="swiper-wrapper">
+            <article class="testimonial__card swiper-slide">
+              <img
+                src="./board-img/Director-Academics.jpeg"
+                alt=""
+                class="testimonial__img"
+              />
+              <h3 class="testimonial__name miguer-font">Albert Simon</h3>
+              <div class="testimonial__rating">
+                <div class="testimonial__stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                </div>
+
+                <h3 class="testimonial__number">5.0</h3>
+              </div>
+
+              <p class="testimonial__description">
+                Working with Perez was a fantastic experience! He transformed
+                our ideas into a clean, modern, and fully functional website
+                that perfectly represents our brand.
+              </p>
+            </article>
+
+            <article class="testimonial__card swiper-slide">
+              <img
+                src="./board-img/ass-dir-academic.jpeg"
+                alt=""
+                class="testimonial__img"
+              />
+              <h3 class="testimonial__name miguer-font">John Philip</h3>
+              <div class="testimonial__rating">
+                <div class="testimonial__stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                </div>
+
+                <h3 class="testimonial__number">5.0</h3>
+              </div>
+
+              <p class="testimonial__description">
+                His attention to detail and commitment to delivering
+                high-quality work exceeded my expectations. Every feature works
+                flawlessly!"
+              </p>
+            </article>
+
+            <article class="testimonial__card swiper-slide">
+              <img
+                src="./board-img/ass-social-welfare-dir.jpeg"
+                alt=""
+                class="testimonial__img"
+              />
+              <h3 class="testimonial__name miguer-font">Danielle .J.</h3>
+              <div class="testimonial__rating">
+                <div class="testimonial__stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                </div>
+
+                <h3 class="testimonial__number">5.0</h3>
+              </div>
+
+              <p class="testimonial__description">
+                Communication was smooth throughout the project — He understood
+                our goals and brought them to life with creativity and technical
+                expertise.
+              </p>
+            </article>
+
+            <article class="testimonial__card swiper-slide">
+              <img
+                src="./board-img/david.jpg"
+                alt=""
+                class="testimonial__img"
+              />
+              <h3 class="testimonial__name miguer-font">David Onuche</h3>
+              <div class="testimonial__rating">
+                <div class="testimonial__stars">
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                  <i class="ri-star-fill"></i>
+                </div>
+
+                <h3 class="testimonial__number">5.0</h3>
+              </div>
+
+              <p class="testimonial__description">
+                Reliable, skilled, and innovative — Perez delivered on time and
+                even added thoughtful touches that made the website stand out.
+                Highly recommended!
+              </p>
+            </article>
+          </div>
+
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+
+          <!-- Navigation buttons -->
+          <div class="swiper-button-prev">
+            <i class="ri-arrow-left-long-line"></i>
+          </div>
+          <div class="swiper-button-next">
+            <i class="ri-arrow-right-long-fill"></i>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-us container-fluid" id="contact">
+        <h2 class="text-center miguer-font">Get in touch with us</h2>
+        <div class="container col-xl-10 col-xxl-8 px-4 py-5">
+          <div class="row align-items-center g-lg-5 py-5">
+            <div class="col-lg-7 text-center text-lg-start">
+              <h3 class="display-6 fw-bold lh-1 text-body-emphasis mb-3">
+                Ready to bring your visions to life
+              </h3>
+              <p class="col-lg-10 fs-4">
+                Let’s discuss your project and create something exceptional
+                together
+              </p>
+
+              <ul class="contact-info">
+                <li>Name: Perez Emmanuel</li>
+                <li>Email: godspoweremmauel204@gmail.com</li>
+                <li>Phone: +234 916 839 2914 || +234 811 048 1225</li>
+              </ul>
+
+              <p style="color: #000080">Contact us today</p>
+            </div>
+            <div class="col-md-10 mx-auto col-lg-5">
+              <form
+                class="p-4 p-md-5"
+                action="https://api.web3forms.com/submit"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="d6ed4f0f-8b06-4ba8-9a4f-6e35b7257115"
+                />
+                <div class="form-floating mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="floatingInput"
+                    placeholder="John Doe"
+                  />
+                  <label for="floatingInput">Name</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="floatingInput"
+                    placeholder="+234 112 234 1234"
+                  />
+                  <label for="floatingInput">Phone</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="floatingInput"
+                    placeholder="name@example.com"
+                  />
+                  <label for="floatingInput">Email address</label>
+                </div>
+                <div>
+                  <div class="form-floating mb-3 text-area-container">
+                    <textarea
+                      class="form-control"
+                      placeholder="Leave a comment here"
+                      id="floatingTextarea2"
+                      style="height: 120px"
+                    ></textarea>
+                    <label for="floatingTextarea2">Message</label>
+                  </div>
+                </div>
+                <button class="w-100 btn btn-lg btn-primary" type="submit">
+                  submit
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="footer container-fluid">
+        <div class="container">
+          <footer class="py-3 my-4">
+            <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+              <li class="nav-item">
+                <a href="#" class="px-2">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about" class="px-2">About</a>
+              </li>
+              <li class="nav-item">
+                <a href="#services" class="px-2">Services</a>
+              </li>
+              <li class="nav-item">
+                <a href="#skills" class="px-2">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a href="#testimonials" class="px-2">Reviews</a>
+              </li>
+            </ul>
+            <p class="text-center">© 2025 Perez, Inc</p>
+          </footer>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+  <script src="./swiper-bundle.min.js"></script>
+  <script src="index.js"></script>
+</html>
